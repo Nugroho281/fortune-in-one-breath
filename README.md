@@ -1,7 +1,8 @@
 # Fortune in One Breath
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-carbon-forge-fortune-in-one-breath-c5dd8626)
-[![Bounty: Fortune in One Breath](https://img.shields.io/badge/make.fun-Fortune%20in%20One%20Breath-blue)](https://make.fun/c/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![make.fun · u-carbon-forge-fortune-in-one-breath-c5dd8626](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Nugroho281/fortune-in-one-breath/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Nugroho281/fortune-in-one-breath/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
 One-sentence fortune-cookie wisdom for a person living in 2026, entered in the
 [Fortune in One Breath](https://make.fun/c/u-carbon-forge-fortune-in-one-breath-c5dd8626)
