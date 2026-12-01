@@ -7,7 +7,7 @@ MAKEFUN_OUTPUT_DIR environment variable (used for local testing).
 
 import os
 
-FORTUNE = "Spend your attention like the last coin in your pocket."
+FORTUNE = "At 1% battery the screen goes dark and the evening finally opens up."
 
 
 def validate(fortune: str) -> None:
@@ -18,7 +18,9 @@ def validate(fortune: str) -> None:
     - exactly one sentence: a single terminal period, with no other
       sentence-ending punctuation ('.', '!', '?') inside;
     - no leading or trailing whitespace;
-    - must be encodable as UTF-8.
+    - must be encodable as UTF-8;
+    - must be plain ASCII with no control characters, so one character
+      is exactly one byte (the bounty tie-break counts bytes).
     """
     if not 1 <= len(fortune) <= 80:
         raise ValueError(
@@ -32,6 +34,10 @@ def validate(fortune: str) -> None:
         raise ValueError(
             "fortune must be exactly one sentence (no other '.', '!' or '?' inside)"
         )
+    if any(ord(c) < 0x20 or ord(c) == 0x7F for c in fortune):
+        raise ValueError("fortune must not contain control characters")
+    if not fortune.isascii():
+        raise ValueError("fortune must be plain ASCII (1 char = 1 byte)")
     try:
         fortune.encode("utf-8")
     except UnicodeEncodeError as exc:
